@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+  <!-- LINK GLOBAL CSS FIRST -->
+  <link rel="stylesheet" href="assets/css/global.css">
+
+  <!-- Login-specific CSS -->
+  <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="lamp-area">
+      <div class="lamp">
+        <div class="chain"></div>
+        <div class="shade">
+          <div class="bulb"></div>
+        </div>
+      </div>
+    </div>
+
+    <main class="login-wrap">
+      <h1>Login</h1>
+      <form id="login-form">
+        <label>
+          Username
+          <input name="username" type="text" autocomplete="username" />
+        </label>
+        <label>
+          Password
+          <input name="password" type="password" autocomplete="current-password" />
+        </label>
+        <button type="submit">Enter</button>
+      </form>
+      <p class="hint">Username: admin, Password: 1234</p>
+    </main>
+  </div>
+
+  <!-- Include separate JS files -->
+  <script src="assets/javascript/amine.js"></script>
+  <script src="assets/javascript/monir.js"></script>
+</body>
+</html>
